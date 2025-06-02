@@ -1,0 +1,23 @@
+\= Vectox =
+
+'''Vectox''' is a modern, lightweight 64-bit hobbyist operating system written entirely in '''C'''. Built from scratch for performance, modularity, and low-level graphics control, Vectox is ideal for learning OS development, experimenting with kernels, and extending advanced graphical systems.
+
+\== 🚧 Work in Progress ==
+
+Vectox is currently under heavy development. Many of the features described below are in progress or planned.
+
+We welcome '''issues, feedback, feature suggestions, and contributions'''! Feel free to participate and help shape the future of Vectox.
+
+\== ✨ Features ==
+
+* 64-bit architecture (x86\_64)
+* Limine bootloader integration
+* EXT4 filesystem support (planned)
+* Modular kernel with:
+  \*\* Basic memory management
+  \*\* Multi-threading support (planned)
+* Framebuffer-based GPU rendering
+* Custom shell and userland utilities
+* Tools written in C for boot, kernel, and driver development
+* Clean, simple codebase designed for learning and customization
+* Open-source and permissively licensed (MIT)
